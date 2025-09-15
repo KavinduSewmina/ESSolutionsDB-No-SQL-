@@ -1,0 +1,80 @@
+[{
+  "_id": {
+    "$oid": "68c6e97e4a60f28ddd6f648e"
+  },
+  "colonistId": "C001",
+  "firstName": "Mala",
+  "surname": "Perera",
+  "dob": "1990-04-12",
+  "gender": "Female",
+  "contactNo": "+94-71-1234567",
+  "civilStatus": "Single",
+  "qualifications": [
+    "Engineering"
+  ],
+  "dependents": [
+    {
+      "name": "Kamal Perera",
+      "dob": "2015-02-10",
+      "relationship": "Son"
+    }
+  ],
+  "houseLot": "H01"
+},
+{
+  "_id": {
+    "$oid": "68c6e97e4a60f28ddd6f648f"
+  },
+  "colonistId": "C002",
+  "firstName": "Ravi",
+  "surname": "Silva",
+  "dob": "1983-11-02",
+  "gender": "Male",
+  "contactNo": "+94-71-9876543",
+  "civilStatus": "Married",
+  "qualifications": [
+    "Medical"
+  ],
+  "dependents": [],
+  "houseLot": "H02"
+},
+{
+  "_id": {
+    "$oid": "68c6f09c4a60f28ddd6f64a4"
+  },
+  "colonistId": "C003",
+  "firstName": "Teena",
+  "surname": "Perera",
+  "dob": "1995-04-02",
+  "gender": "Female",
+  "contactNo": "+94-78-1234567",
+  "civilStatus": "Single",
+  "qualifications": [
+    "Engineering"
+  ],
+  "dependents": [
+    {
+      "name": "Kamal Perera",
+      "dob": "2015-02-10",
+      "relationship": "Son"
+    }
+  ],
+  "houseLot": "H03"
+},
+{
+  "_id": {
+    "$oid": "68c6f09c4a60f28ddd6f64a5"
+  },
+  "colonistId": "C004",
+  "firstName": "Dhananjaya",
+  "surname": "Silva",
+  "dob": "1998-10-02",
+  "gender": "Male",
+  "contactNo": "+94-77-9876543",
+  "civilStatus": "Married",
+  "qualifications": [
+    "Medical"
+  ],
+  "dependents": [],
+  "houseLot": "H04"
+}]

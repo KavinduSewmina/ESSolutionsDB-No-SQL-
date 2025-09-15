@@ -1,0 +1,50 @@
+[{
+  "_id": {
+    "$oid": "68c6eaad4a60f28ddd6f6496"
+  },
+  "tripId": "T100",
+  "jetCode": "JET-A1",
+  "launchDate": "2025-03-10",
+  "returnDate": null,
+  "passengers": [
+    "C001",
+    "C002"
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c6eaad4a60f28ddd6f6497"
+  },
+  "tripId": "T200",
+  "jetCode": "JET-B2",
+  "launchDate": "2025-06-01",
+  "returnDate": "2025-06-20",
+  "passengers": [
+    "C002"
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c6efad4a60f28ddd6f649e"
+  },
+  "tripId": "T300",
+  "jetCode": "JET-C3",
+  "launchDate": "2025-03-15",
+  "returnDate": null,
+  "passengers": [
+    "C001",
+    "C002"
+  ]
+},
+{
+  "_id": {
+    "$oid": "68c6efad4a60f28ddd6f649f"
+  },
+  "tripId": "T400",
+  "jetCode": "JET-D4",
+  "launchDate": "2025-06-20",
+  "returnDate": "2025-06-30",
+  "passengers": [
+    "C002"
+  ]
+}]

@@ -1,0 +1,44 @@
+[{
+  "_id": {
+    "$oid": "68c6ea8b4a60f28ddd6f6492"
+  },
+  "jetCode": "JET-A1",
+  "jetType": "E-Jet Mark II",
+  "passengerSeats": 50,
+  "nuclearEnginePower": 1250.5,
+  "weight": 95000,
+  "powerSource": "Nuclear"
+},
+{
+  "_id": {
+    "$oid": "68c6ea8b4a60f28ddd6f6493"
+  },
+  "jetCode": "JET-B2",
+  "jetType": "E-Jet Cargo",
+  "passengerSeats": 20,
+  "nuclearEnginePower": 800,
+  "weight": 120000,
+  "powerSource": "HydroFusion"
+},
+{
+  "_id": {
+    "$oid": "68c6eff74a60f28ddd6f64a1"
+  },
+  "jetCode": "JET-C3",
+  "jetType": "E-Jet Mark II",
+  "passengerSeats": 50,
+  "nuclearEnginePower": 1250.5,
+  "weight": 95000,
+  "powerSource": "Nuclear"
+},
+{
+  "_id": {
+    "$oid": "68c6eff74a60f28ddd6f64a2"
+  },
+  "jetCode": "JET-D4",
+  "jetType": "E-Jet Cargo",
+  "passengerSeats": 20,
+  "nuclearEnginePower": 800,
+  "weight": 120000,
+  "powerSource": "HydroFusion"
+}]
